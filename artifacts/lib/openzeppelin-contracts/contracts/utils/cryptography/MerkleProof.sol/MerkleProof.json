@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "MerkleProof",
+  "sourceName": "lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220d709ac4f4a0d49a890f02c590382ace8e11110f0ea1028c7df12f6d54c32370a64736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220d709ac4f4a0d49a890f02c590382ace8e11110f0ea1028c7df12f6d54c32370a64736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

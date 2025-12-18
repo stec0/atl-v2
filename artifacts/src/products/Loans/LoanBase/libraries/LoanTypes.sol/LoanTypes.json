@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "LoanTypes",
+  "sourceName": "src/products/Loans/LoanBase/libraries/LoanTypes.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea26469706673582212200a3323be3434b408730dca38c6d74c928d685f01a24d93fafc2fadd3eaafbe4364736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea26469706673582212200a3323be3434b408730dca38c6d74c928d685f01a24d93fafc2fadd3eaafbe4364736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

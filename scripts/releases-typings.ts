@@ -1,0 +1,51 @@
+import type { V211 as Bullet } from '../releases-typechain/Bullet/V211'
+import type { V211 as CouponBullet } from '../releases-typechain/CouponBullet/V211'
+import type { V211 as InstallmentLoan } from '../releases-typechain/InstallmentLoan/V211'
+import { V211__factory as BulletFactory } from '../releases-typechain/factories/Bullet/V211__factory'
+
+export type { V200 as ERC20 } from '../releases-typechain/ERC20/V200'
+export { V200__factory as ERC20Factory } from '../releases-typechain/factories/ERC20/V200__factory'
+export type { V210 as IPoolsController } from '../releases-typechain/IPoolsController/V210'
+export { V210__factory as IPoolsControllerFactory } from '../releases-typechain/factories/IPoolsController/V210__factory'
+
+export type { V200 as FactoryRegistry } from '../releases-typechain/FactoryRegistry/V200'
+export { V200__factory as FactoryRegistryFactory } from '../releases-typechain/factories/FactoryRegistry/V200__factory'
+export type { V200 as IProductFactory } from '../releases-typechain/IProductFactory/V200'
+export { V200__factory as IProductFactoryFactory } from '../releases-typechain/factories/IProductFactory/V200__factory'
+
+export type { V211 as NeutralAdapter } from '../releases-typechain/NeutralAdapter/V211'
+export { V211__factory as NeutralAdapterFactory } from '../releases-typechain/factories/NeutralAdapter/V211__factory'
+export type { V211 as AaveV2V3Adapter } from '../releases-typechain/AaveV2V3Adapter/V211'
+export { V211__factory as AaveV2V3AdapterFactory } from '../releases-typechain/factories/AaveV2V3Adapter/V211__factory'
+
+export type { V211 as PoolTokenFeesController } from '../releases-typechain/PoolTokenFeesController/V211'
+export { V211__factory as PoolTokenFeesControllerFactory } from '../releases-typechain/factories/PoolTokenFeesController/V211__factory'
+export type { V211 as PoolCustodian } from '../releases-typechain/PoolCustodian/V211'
+export { V211__factory as PoolCustodianFactory } from '../releases-typechain/factories/PoolCustodian/V211__factory'
+export type { V211 as StandardRolesManager } from '../releases-typechain/StandardRolesManager/V211'
+export { V211__factory as StandardRolesManagerFactory } from '../releases-typechain/factories/StandardRolesManager/V211__factory'
+
+export type { V210 as IPool } from '../releases-typechain/IPool/V210'
+export { V210__factory as IPoolFactory } from '../releases-typechain/factories/IPool/V210__factory'
+export type { V211 as RevolvingCreditLine } from '../releases-typechain/RevolvingCreditLine/V211'
+export { V211__factory as RevolvingCreditLineFactory } from '../releases-typechain/factories/RevolvingCreditLine/V211__factory'
+export type Loan = CouponBullet & InstallmentLoan & Bullet
+// @dev We cheat here as we don't expose the abstract Loan contract and the interface is not complete
+export const LoanFactory = BulletFactory
+export type { V211 as Bullet } from '../releases-typechain/Bullet/V211'
+export { V211__factory as BulletFactory } from '../releases-typechain/factories/Bullet/V211__factory'
+export type { V211 as CouponBullet } from '../releases-typechain/CouponBullet/V211'
+export { V211__factory as CouponBulletFactory } from '../releases-typechain/factories/CouponBullet/V211__factory'
+export type { V211 as InstallmentLoan } from '../releases-typechain/InstallmentLoan/V211'
+export { V211__factory as InstallmentLoanFactory } from '../releases-typechain/factories/InstallmentLoan/V211__factory'
+
+export type { V210 as IRewardsManager } from '../releases-typechain/IRewardsManager/V210'
+export { V210__factory as IRewardsManagerFactory } from '../releases-typechain/factories/IRewardsManager/V210__factory'
+export type { V210 as IRCLRewardsManager } from '../releases-typechain/IRCLRewardsManager/V210'
+export { V210__factory as IRCLRewardsManagerFactory } from '../releases-typechain/factories/IRCLRewardsManager/V210__factory'
+export type { V211 as ContinuousERC20Rewards } from '../releases-typechain/ContinuousERC20Rewards/V211'
+export { V211__factory as ContinuousERC20RewardsFactory } from '../releases-typechain/factories/ContinuousERC20Rewards/V211__factory'
+export type { V211 as TermERC20Rewards } from '../releases-typechain/TermERC20Rewards/V211'
+export { V211__factory as TermERC20RewardsFactory } from '../releases-typechain/factories/TermERC20Rewards/V211__factory'
+export type { V211 as RateWeightedTermERC20Rewards } from '../releases-typechain/RateWeightedTermERC20Rewards/V211'
+export { V211__factory as RateWeightedTermERC20RewardsFactory } from '../releases-typechain/factories/RateWeightedTermERC20Rewards/V211__factory'

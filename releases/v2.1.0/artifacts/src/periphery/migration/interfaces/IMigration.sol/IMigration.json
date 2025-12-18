@@ -1,0 +1,44 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "IMigration",
+  "sourceName": "src/periphery/migration/interfaces/IMigration.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "MIG_MISMATCHED_TOKENS",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MIG_POSITION_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MIG_WRONG_ORIGIN_POOL",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MIG_ZERO_INPUT",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "tokenId",
+          "type": "uint256"
+        }
+      ],
+      "name": "migrate",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

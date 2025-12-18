@@ -1,0 +1,290 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "NeutralAdapter",
+  "sourceName": "src/common/custodian/adapters/NeutralAdapter.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "RAY",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "WAD",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "adapter",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "collectRewards",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "currentRewardsOperator",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "deposit",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "success",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "pure",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "depositedBalance",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "empty",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "success",
+          "type": "bool"
+        },
+        {
+          "internalType": "uint256",
+          "name": "withdrawnAmount",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "lastYieldFactor",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "operatorsRewards",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "pending",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "generated",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "pool",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "rolesManager",
+      "outputs": [
+        {
+          "internalType": "contract IRolesManager",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes4",
+          "name": "interfaceId",
+          "type": "bytes4"
+        }
+      ],
+      "name": "supportsInterface",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "supportsToken",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "pure",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "token",
+      "outputs": [
+        {
+          "internalType": "contract ERC20",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "withdraw",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "success",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "pure",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "yieldProvider",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "yieldProviderBalance",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x60a08060405234603757600380546001600160a01b031916905560006080819052600555610410908161003d82396080518160fb0152f35b600080fdfe60806040818152600436101561001457600080fd5b600091823560e01c90816301ffc9a7146103645750806303eadcfc1461033c578063061f76501461030e57806316f0115b146102e75780632e1a7d4d1461017d57806330faeb54146102c957806344bfc6bf146102ab578063552033c4146102855780636a1460241461026357806370bb45b314610239578063759ee3721461021b578063a3574c5b146101f3578063a82250a8146101cb578063af1f1a1514610182578063b6b55f251461017d578063cd5919e714610155578063f2a75fe41461012e5763fc0c546a146100e857600080fd5b3461012a578160031936011261012a57517f00000000000000000000000000000000000000000000000000000000000000006001600160a01b03168152602090f35b5080fd5b50903461015257806003193601126101525750600554815190600182526020820152f35b80fd5b503461012a578160031936011261012a5760045490516001600160a01b039091168152602090f35b6103b9565b503461012a57602036600319011261012a576004356001600160a01b038116908190036101c75791819281526006602052206001815491015482519182526020820152f35b8280fd5b503461012a578160031936011261012a5760035490516001600160a01b039091168152602090f35b503461012a578160031936011261012a5760015490516001600160a01b039091168152602090f35b503461012a578160031936011261012a576020906007549051908152f35b503461012a578160031936011261012a576b033b2e3c9fd0803ce800000060085551908152602090f35b503461012a578160031936011261012a5760209051670de0b6b3a76400008152f35b503461012a578160031936011261012a57602090516b033b2e3c9fd0803ce80000008152f35b503461012a578160031936011261012a576020906005549051908152f35b503461012a578160031936011261012a576020906008549051908152f35b503461012a578160031936011261012a57905490516001600160a01b039091168152602090f35b503461012a57602036600319011261012a576004356001600160a01b0381160361012a576020905160018152f35b503461012a578160031936011261012a5760025490516001600160a01b039091168152602090f35b83903461012a57602036600319011261012a5760043563ffffffff60e01b81168091036101c75760209250631cac4e6f60e01b81149081156103a8575b5015158152f35b6301ffc9a760e01b149050836103a1565b346103d55760203660031901126103d557602060405160018152f35b600080fdfea264697066735822122001cb6758247a080067c119bc1807d98230e42dd26817b90b19891b2a79edbd6664736f6c63430008190033",
+  "deployedBytecode": "0x60806040818152600436101561001457600080fd5b600091823560e01c90816301ffc9a7146103645750806303eadcfc1461033c578063061f76501461030e57806316f0115b146102e75780632e1a7d4d1461017d57806330faeb54146102c957806344bfc6bf146102ab578063552033c4146102855780636a1460241461026357806370bb45b314610239578063759ee3721461021b578063a3574c5b146101f3578063a82250a8146101cb578063af1f1a1514610182578063b6b55f251461017d578063cd5919e714610155578063f2a75fe41461012e5763fc0c546a146100e857600080fd5b3461012a578160031936011261012a57517f00000000000000000000000000000000000000000000000000000000000000006001600160a01b03168152602090f35b5080fd5b50903461015257806003193601126101525750600554815190600182526020820152f35b80fd5b503461012a578160031936011261012a5760045490516001600160a01b039091168152602090f35b6103b9565b503461012a57602036600319011261012a576004356001600160a01b038116908190036101c75791819281526006602052206001815491015482519182526020820152f35b8280fd5b503461012a578160031936011261012a5760035490516001600160a01b039091168152602090f35b503461012a578160031936011261012a5760015490516001600160a01b039091168152602090f35b503461012a578160031936011261012a576020906007549051908152f35b503461012a578160031936011261012a576b033b2e3c9fd0803ce800000060085551908152602090f35b503461012a578160031936011261012a5760209051670de0b6b3a76400008152f35b503461012a578160031936011261012a57602090516b033b2e3c9fd0803ce80000008152f35b503461012a578160031936011261012a576020906005549051908152f35b503461012a578160031936011261012a576020906008549051908152f35b503461012a578160031936011261012a57905490516001600160a01b039091168152602090f35b503461012a57602036600319011261012a576004356001600160a01b0381160361012a576020905160018152f35b503461012a578160031936011261012a5760025490516001600160a01b039091168152602090f35b83903461012a57602036600319011261012a5760043563ffffffff60e01b81168091036101c75760209250631cac4e6f60e01b81149081156103a8575b5015158152f35b6301ffc9a760e01b149050836103a1565b346103d55760203660031901126103d557602060405160018152f35b600080fdfea264697066735822122001cb6758247a080067c119bc1807d98230e42dd26817b90b19891b2a79edbd6664736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

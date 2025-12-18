@@ -1,0 +1,166 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "RevolvingCreditLineErrors",
+  "sourceName": "src/products/RevolvingCreditLines/libraries/Errors.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "RCL_AMOUNT_EXCEEDS_MAX",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_AMOUNT_TOO_HIGH",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_BORROW_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_CANNOT_EXIT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_DEPOSIT_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_DETACH_NOT_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_HAS_OPTED_OUT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_INVALID_FEES_CONTROLLER_MANAGED_POOL",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_INVALID_PHASE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_INVALID_RATE_SPACING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_LOAN_IN_ROLLOVER_PERIOD",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_LOAN_RUNNING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_MATURITY_PASSED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_NO_LIQUIDITY",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_NO_LOAN_RUNNING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_BORROWER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_LENDER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_OPERATOR",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_OWNER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_OPT_OUT_NOT_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_OUT_OF_BOUND_MAX_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_OUT_OF_BOUND_MIN_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_FULLY_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_NOT_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_NOT_FULLY_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_REMAINING_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_REPAY_TOO_EARLY",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_TIMELOCK",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_WRONG_INPUT",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x60566037600b82828239805160001a607314602a57634e487b7160e01b600052600060045260246000fd5b30600052607381538281f3fe73000000000000000000000000000000000000000030146080604052600080fdfea26469706673582212203c0d8610f5f421d2d60e2687a8245b618ee97ee98443f4c4a3a5cb63ba19559e64736f6c634300080d0033",
+  "deployedBytecode": "0x73000000000000000000000000000000000000000030146080604052600080fdfea26469706673582212203c0d8610f5f421d2d60e2687a8245b618ee97ee98443f4c4a3a5cb63ba19559e64736f6c634300080d0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

@@ -1,0 +1,6702 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/FactoryRegistry.sol": {
+      "lastModificationDate": 1718196484288,
+      "contentHash": "1ebdc3ec7228551ed615ba1a8b01eece",
+      "sourceName": "src/FactoryRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+        "./interfaces/IProductFactory.sol",
+        "./interfaces/IFactoryRegistry.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "FactoryRegistry"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/interfaces/IFactoryRegistry.sol": {
+      "lastModificationDate": 1718196474186,
+      "contentHash": "9d4b4b0a590bee67fe492981efd5e266",
+      "sourceName": "src/interfaces/IFactoryRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IProductFactory.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IFactoryRegistry"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/interfaces/IProductFactory.sol": {
+      "lastModificationDate": 1718196466515,
+      "contentHash": "a30daabd53242645d1b18815a665b27a",
+      "sourceName": "src/interfaces/IProductFactory.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IProductFactory"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol": {
+      "lastModificationDate": 1687163077658,
+      "contentHash": "11b77de3cb69dfc6b342ec87bd09cbdd",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../utils/ContextUpgradeable.sol",
+        "../proxy/utils/Initializable.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "OwnableUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol": {
+      "lastModificationDate": 1687163077673,
+      "contentHash": "be27cb63ce8e469db3306a210450385f",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../utils/AddressUpgradeable.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.2"
+      ],
+      "artifacts": [
+        "Initializable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol": {
+      "lastModificationDate": 1687163077673,
+      "contentHash": "eb2268e7f08e65339fdf577dad98c925",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../interfaces/draft-IERC1822Upgradeable.sol",
+        "../ERC1967/ERC1967UpgradeUpgradeable.sol",
+        "./Initializable.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "UUPSUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol": {
+      "lastModificationDate": 1687163077679,
+      "contentHash": "6200b84950eb05b4a92a39fd1d6e0f9b",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../proxy/utils/Initializable.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "ContextUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol": {
+      "lastModificationDate": 1687163077679,
+      "contentHash": "b70d2e0552ab1f44f7e44b5f8379c358",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.1"
+      ],
+      "artifacts": [
+        "AddressUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/interfaces/draft-IERC1822Upgradeable.sol": {
+      "lastModificationDate": 1687163077664,
+      "contentHash": "a6883cfd85607b16c121a02728369eb3",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/interfaces/draft-IERC1822Upgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC1822ProxiableUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/proxy/ERC1967/ERC1967UpgradeUpgradeable.sol": {
+      "lastModificationDate": 1687163077673,
+      "contentHash": "d1ceeaa35b60471b1c6e50d29d70354a",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/ERC1967/ERC1967UpgradeUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../beacon/IBeaconUpgradeable.sol",
+        "../../interfaces/draft-IERC1822Upgradeable.sol",
+        "../../utils/AddressUpgradeable.sol",
+        "../../utils/StorageSlotUpgradeable.sol",
+        "../utils/Initializable.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.2"
+      ],
+      "artifacts": [
+        "ERC1967UpgradeUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/proxy/beacon/IBeaconUpgradeable.sol": {
+      "lastModificationDate": 1687163077673,
+      "contentHash": "21bffd733b4ca013e125a0ffe2e52254",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/beacon/IBeaconUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IBeaconUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts-upgradeable/contracts/utils/StorageSlotUpgradeable.sol": {
+      "lastModificationDate": 1687163077679,
+      "contentHash": "fffe21caed735dbc8a621e3844f0adb1",
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/StorageSlotUpgradeable.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "StorageSlotUpgradeable"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/mocks/FactoryRegistryV2.sol": {
+      "lastModificationDate": 1718196474493,
+      "contentHash": "cfbdaa4ee5efcc89979823bb8518eb6f",
+      "sourceName": "src/mocks/FactoryRegistryV2.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+        "../FactoryRegistry.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "FactoryRegistryV2"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/RCLFactory.sol": {
+      "lastModificationDate": 1718196485959,
+      "contentHash": "bc5b347cb1028c1d5eae1890b47ff56b",
+      "sourceName": "src/products/RevolvingCreditLines/RCLFactory.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../common/fees/PoolTokenFeesController.sol",
+        "../../common/custodian/PoolCustodian.sol",
+        "../../common/roles-manager/StandardRolesManager.sol",
+        "../../interfaces/IProductFactory.sol",
+        "./libraries/RevolvingCreditLineDeployer.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLFactory"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/fees/PoolTokenFeesController.sol": {
+      "lastModificationDate": 1718196487770,
+      "contentHash": "825bfb3bde93bd5d4d4ca720532974de",
+      "sourceName": "src/common/fees/PoolTokenFeesController.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "../custodian/IPoolCustodian.sol",
+        "../../interfaces/IPool.sol",
+        "../../libraries/FixedPointMathLib.sol",
+        "../roles-manager/Managed.sol",
+        "./IFeesController.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "PoolTokenFeesController"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/custodian/PoolCustodian.sol": {
+      "lastModificationDate": 1718198868777,
+      "contentHash": "238336c68cbc048bef261ce4b87a28bf",
+      "sourceName": "src/common/custodian/PoolCustodian.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/access/AccessControl.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol",
+        "../../interfaces/ITimelock.sol",
+        "./adapters/IAdapter.sol",
+        "../custodian/IPoolCustodian.sol",
+        "./CustodianStorage.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "PoolCustodian"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/roles-manager/StandardRolesManager.sol": {
+      "lastModificationDate": 1718196477981,
+      "contentHash": "80502b3c586269db27da50f668fecd37",
+      "sourceName": "src/common/roles-manager/StandardRolesManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/access/AccessControl.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol",
+        "./interfaces/IStandardRolesManager.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "StandardRolesManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/RevolvingCreditLineDeployer.sol": {
+      "lastModificationDate": 1718196472163,
+      "contentHash": "fee149c9dc5b5666ab57b0259352a93a",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/RevolvingCreditLineDeployer.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../RevolvingCreditLine.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RevolvingCreditLineDeployer"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/custodian/IPoolCustodian.sol": {
+      "lastModificationDate": 1718196467383,
+      "contentHash": "d578cd94f116e06d7562146384bfa665",
+      "sourceName": "src/common/custodian/IPoolCustodian.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "../roles-manager/interfaces/IManaged.sol",
+        "./CustodianTimelockLogic.sol",
+        "../../interfaces/ITimelock.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IPoolCustodian"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/interfaces/IPool.sol": {
+      "lastModificationDate": 1718196469454,
+      "contentHash": "acd05e21ee8bafb7a4198cf0149df03d",
+      "sourceName": "src/interfaces/IPool.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IPool"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/libraries/FixedPointMathLib.sol": {
+      "lastModificationDate": 1718196482772,
+      "contentHash": "cc304d836184097b44f53b49dbde68f6",
+      "sourceName": "src/libraries/FixedPointMathLib.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/solmate/src/utils/FixedPointMathLib.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "FixedPointMathLib"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/roles-manager/Managed.sol": {
+      "lastModificationDate": 1718196484414,
+      "contentHash": "534c088484a40f055699176eb6befcd9",
+      "sourceName": "src/common/roles-manager/Managed.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "./interfaces/IManaged.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "Managed"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/fees/IFeesController.sol": {
+      "lastModificationDate": 1718196474615,
+      "contentHash": "a8ec0e47b1682391f51ff7c95c9252dd",
+      "sourceName": "src/common/fees/IFeesController.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IFeesController"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol": {
+      "lastModificationDate": 1687163077577,
+      "contentHash": "a9d2146925da52142435d3bb8df53c3c",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IERC20.sol",
+        "./extensions/IERC20Metadata.sol",
+        "../../utils/Context.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "ERC20"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol": {
+      "lastModificationDate": 1687163077579,
+      "contentHash": "76814c83c32552ed2b521c816b4d801a",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../IERC20.sol",
+        "../../../utils/Address.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "SafeERC20"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/roles-manager/interfaces/IManaged.sol": {
+      "lastModificationDate": 1718196480671,
+      "contentHash": "8a2d135d4c54d9c7a90de743f16fffbf",
+      "sourceName": "src/common/roles-manager/interfaces/IManaged.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IRolesManager.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IManaged"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/interfaces/ITimelock.sol": {
+      "lastModificationDate": 1718196467135,
+      "contentHash": "a71287830141172d3413a7ffdc05f61b",
+      "sourceName": "src/interfaces/ITimelock.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ITimelock"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/custodian/CustodianTimelockLogic.sol": {
+      "lastModificationDate": 1718196475265,
+      "contentHash": "40102a2127be827d005409512922e6f8",
+      "sourceName": "src/common/custodian/CustodianTimelockLogic.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../interfaces/ITimelock.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "CustodianTimelockLogic"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": {
+      "lastModificationDate": 1687163077585,
+      "contentHash": "03e6768535ac4da0e9756f1d8a4a018a",
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC165"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/roles-manager/interfaces/IRolesManager.sol": {
+      "lastModificationDate": 1718196465654,
+      "contentHash": "69ffba820a3ddbe999921adf5e832f20",
+      "sourceName": "src/common/roles-manager/interfaces/IRolesManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRolesManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol": {
+      "lastModificationDate": 1687163077579,
+      "contentHash": "cd8e72e5859bddd5fd26b2fb5c51c846",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../utils/introspection/IERC165.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC721"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/solmate/src/utils/FixedPointMathLib.sol": {
+      "lastModificationDate": 1687163077732,
+      "contentHash": "ff0a49d9a7f651401310e1368ce46733",
+      "sourceName": "lib/solmate/src/utils/FixedPointMathLib.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.8.0"
+      ],
+      "artifacts": [
+        "FixedPointMathLib"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": {
+      "lastModificationDate": 1687163077577,
+      "contentHash": "ad7c2d0af148c8f9f097d65deeb4da6b",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC20"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/utils/Context.sol": {
+      "lastModificationDate": 1687163077583,
+      "contentHash": "5f2c5c4b6af2dd4551027144797bc8be",
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Context"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol": {
+      "lastModificationDate": 1687163077578,
+      "contentHash": "909ab67fc5c25033fe6cd364f8c056f9",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../IERC20.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC20Metadata"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "lastModificationDate": 1687163077583,
+      "contentHash": "ad714a6368ee7d43cded6bbe8af0b155",
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.1"
+      ],
+      "artifacts": [
+        "Address"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/custodian/CustodianStorage.sol": {
+      "lastModificationDate": 1718196468922,
+      "contentHash": "98ba624cb176c4b754285572129e8be6",
+      "sourceName": "src/common/custodian/CustodianStorage.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol",
+        "../roles-manager/interfaces/IRolesManager.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "CustodianStorage"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/custodian/adapters/IAdapter.sol": {
+      "lastModificationDate": 1718196470434,
+      "contentHash": "54b65388532018ed59981c48b230d748",
+      "sourceName": "src/common/custodian/adapters/IAdapter.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IAdapter"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/access/AccessControl.sol": {
+      "lastModificationDate": 1687163077561,
+      "contentHash": "08101487003fda67e21e6d2cfe35bb2e",
+      "sourceName": "lib/openzeppelin-contracts/contracts/access/AccessControl.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IAccessControl.sol",
+        "../utils/Context.sol",
+        "../utils/Strings.sol",
+        "../utils/introspection/ERC165.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "AccessControl"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol": {
+      "lastModificationDate": 1687163077584,
+      "contentHash": "0e7db055ce108f9da7bb6686a00287c0",
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IERC165.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "ERC165"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/utils/Strings.sol": {
+      "lastModificationDate": 1687163077583,
+      "contentHash": "9c54c6c065d9e590fdcdd72c451425b9",
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Strings"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/access/IAccessControl.sol": {
+      "lastModificationDate": 1687163077561,
+      "contentHash": "57c84298234411cea19c7c284d86be8b",
+      "sourceName": "lib/openzeppelin-contracts/contracts/access/IAccessControl.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IAccessControl"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/roles-manager/interfaces/IStandardRolesManager.sol": {
+      "lastModificationDate": 1718196481192,
+      "contentHash": "76baa8c9e5af2dc7e83128007d084f70",
+      "sourceName": "src/common/roles-manager/interfaces/IStandardRolesManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IRolesManager.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IStandardRolesManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/RevolvingCreditLine.sol": {
+      "lastModificationDate": 1718196477978,
+      "contentHash": "ccf7d3c533ecdef353ad2483395cc0a5",
+      "sourceName": "src/products/RevolvingCreditLines/RevolvingCreditLine.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./interfaces/IRevolvingCreditLine.sol",
+        "./libraries/DataTypes.sol",
+        "./modules/RCLBorrowers.sol",
+        "./modules/RCLGovernance.sol",
+        "./modules/RCLLenders.sol",
+        "./modules/RCLState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RevolvingCreditLine"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/DataTypes.sol": {
+      "lastModificationDate": 1718196477930,
+      "contentHash": "5c1e363f5bdf0cc117c594fae4d27960",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/DataTypes.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "DataTypes"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/RCLGovernance.sol": {
+      "lastModificationDate": 1718196487467,
+      "contentHash": "6ef64f26ec815cf30c380d1d08bf121b",
+      "sourceName": "src/products/RevolvingCreditLines/modules/RCLGovernance.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../common/non-standard-repayment/INonStandardRepaymentModule.sol",
+        "../libraries/Errors.sol",
+        "./interfaces/IRCLGovernance.sol",
+        "./RCLState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLGovernance"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/interfaces/IRevolvingCreditLine.sol": {
+      "lastModificationDate": 1718196476977,
+      "contentHash": "9eb0a9b537790706d03e76919e0cf6e6",
+      "sourceName": "src/products/RevolvingCreditLines/interfaces/IRevolvingCreditLine.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./../modules/interfaces/IRCLState.sol",
+        "./../modules/interfaces/IRCLGovernance.sol",
+        "./../modules/interfaces/IRCLBorrowers.sol",
+        "./../modules/interfaces/IRCLLenders.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRevolvingCreditLine"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/RCLLenders.sol": {
+      "lastModificationDate": 1718196497010,
+      "contentHash": "885096faf38331e83509dd6a830b4d78",
+      "sourceName": "src/products/RevolvingCreditLines/modules/RCLLenders.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/solmate/src/tokens/ERC721.sol",
+        "../../../libraries/FixedPointMathLib.sol",
+        "../libraries/DataTypes.sol",
+        "../libraries/Errors.sol",
+        "../libraries/LenderLogic.sol",
+        "./interfaces/IRCLLenders.sol",
+        "./RCLState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLLenders"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/RCLBorrowers.sol": {
+      "lastModificationDate": 1718196489910,
+      "contentHash": "8ab8193bd3f590369779df1944e6c59c",
+      "sourceName": "src/products/RevolvingCreditLines/modules/RCLBorrowers.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../libraries/FixedPointMathLib.sol",
+        "../libraries/BorrowerLogic.sol",
+        "./interfaces/IRCLBorrowers.sol",
+        "./RCLState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLBorrowers"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/RCLState.sol": {
+      "lastModificationDate": 1718196488244,
+      "contentHash": "479723c881a280aff85c0a5ef989d22c",
+      "sourceName": "src/products/RevolvingCreditLines/modules/RCLState.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/security/ReentrancyGuard.sol",
+        "../../../common/custodian/IPoolCustodian.sol",
+        "../../../common/fees/IFeesController.sol",
+        "../../../common/roles-manager/Managed.sol",
+        "../../../libraries/FundsTransfer.sol",
+        "./../libraries/DataTypes.sol",
+        "./../libraries/Errors.sol",
+        "./../libraries/RCLValidation.sol",
+        "./interfaces/IRCLState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLState"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/non-standard-repayment/INonStandardRepaymentModule.sol": {
+      "lastModificationDate": 1718196471690,
+      "contentHash": "b7ed9dd6f7b2ab180f8de47d1a65f28a",
+      "sourceName": "src/common/non-standard-repayment/INonStandardRepaymentModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "INonStandardRepaymentModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/Errors.sol": {
+      "lastModificationDate": 1718196469746,
+      "contentHash": "c803d61a192e0538559958e9835ae577",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/Errors.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RevolvingCreditLineErrors"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/interfaces/IRCLGovernance.sol": {
+      "lastModificationDate": 1718196474982,
+      "contentHash": "1cc41043d9238cc7d252434256502a80",
+      "sourceName": "src/products/RevolvingCreditLines/modules/interfaces/IRCLGovernance.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/fees/IFeesController.sol",
+        "../../../../interfaces/ITimelock.sol",
+        "../../libraries/RclTimelockLogic.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRCLGovernance"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/libraries/FundsTransfer.sol": {
+      "lastModificationDate": 1718196473450,
+      "contentHash": "8983eba726394e93b5650e3f97a5312e",
+      "sourceName": "src/libraries/FundsTransfer.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "../common/custodian/IPoolCustodian.sol",
+        "../common/fees/IFeesController.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "FundsTransfer"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/RCLValidation.sol": {
+      "lastModificationDate": 1718196484336,
+      "contentHash": "235c123d9852b17e4fcf2c1837ec464e",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/RCLValidation.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLValidation"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/interfaces/IRCLState.sol": {
+      "lastModificationDate": 1718196474714,
+      "contentHash": "30bef2568e220feb9b2fef998c21121a",
+      "sourceName": "src/products/RevolvingCreditLines/modules/interfaces/IRCLState.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/custodian/IPoolCustodian.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRCLState"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/security/ReentrancyGuard.sol": {
+      "lastModificationDate": 1687163077576,
+      "contentHash": "92f9448b23a90ea3bb932ee55cc3ccce",
+      "sourceName": "lib/openzeppelin-contracts/contracts/security/ReentrancyGuard.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "ReentrancyGuard"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/RclTimelockLogic.sol": {
+      "lastModificationDate": 1718196482785,
+      "contentHash": "e7b1d31263c0729d86c16d1fb050f126",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/RclTimelockLogic.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../interfaces/ITimelock.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RclTimelockLogic"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/interfaces/IRCLBorrowers.sol": {
+      "lastModificationDate": 1718196472077,
+      "contentHash": "7fd1ea61243ec19c3b1104808b972ef2",
+      "sourceName": "src/products/RevolvingCreditLines/modules/interfaces/IRCLBorrowers.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRCLBorrowers"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/modules/interfaces/IRCLLenders.sol": {
+      "lastModificationDate": 1718196474966,
+      "contentHash": "19630c6bea375de71738811549893ba6",
+      "sourceName": "src/products/RevolvingCreditLines/modules/interfaces/IRCLLenders.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRCLLenders"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/LenderLogic.sol": {
+      "lastModificationDate": 1718196497071,
+      "contentHash": "8202a079f6adc0c2fd4558c722fc0c69",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/LenderLogic.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../libraries/FixedPointMathLib.sol",
+        "./AccrualsHelpers.sol",
+        "./BorrowerLogic.sol",
+        "./DataTypes.sol",
+        "./Errors.sol",
+        "./PositionHelpers.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LenderLogic"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/solmate/src/tokens/ERC721.sol": {
+      "lastModificationDate": 1687163077732,
+      "contentHash": "ecc06cefc5404b9e1adbc2e459d5757e",
+      "sourceName": "lib/solmate/src/tokens/ERC721.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.8.0"
+      ],
+      "artifacts": [
+        "ERC721",
+        "ERC721TokenReceiver"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/PositionHelpers.sol": {
+      "lastModificationDate": 1718196494719,
+      "contentHash": "59db444b98ffa6ec281694833039c59e",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/PositionHelpers.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../libraries/FixedPointMathLib.sol",
+        "./AccrualsHelpers.sol",
+        "./DataTypes.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "PositionHelpers"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/BorrowerLogic.sol": {
+      "lastModificationDate": 1718196494276,
+      "contentHash": "10cd1db9a88731e676c02472c7dd579c",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/BorrowerLogic.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../common/fees/IFeesController.sol",
+        "../../../libraries/FixedPointMathLib.sol",
+        "./AccrualsHelpers.sol",
+        "./Errors.sol",
+        "./DataTypes.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "BorrowerLogic"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/libraries/AccrualsHelpers.sol": {
+      "lastModificationDate": 1718196479961,
+      "contentHash": "e6c471174c9d569f374c9a4d97b8dd0c",
+      "sourceName": "src/products/RevolvingCreditLines/libraries/AccrualsHelpers.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../libraries/FixedPointMathLib.sol",
+        "./DataTypes.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "AccrualsHelpers"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/modules/LoanState.sol": {
+      "lastModificationDate": 1718196484313,
+      "contentHash": "a5fa5b881c6ed4f59e0f3561248a946e",
+      "sourceName": "src/products/Loans/LoanBase/modules/LoanState.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/fees/IFeesController.sol",
+        "../../../../common/custodian/IPoolCustodian.sol",
+        "../../../../common/roles-manager/Managed.sol",
+        "../../../../libraries/FundsTransfer.sol",
+        "../libraries/LoanTimelockLogic.sol",
+        "../interfaces/ILoanState.sol",
+        "../libraries/LoanTypes.sol",
+        "../libraries/LoanErrors.sol",
+        "../libraries/LoanValidation.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanState"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/libraries/LoanTimelockLogic.sol": {
+      "lastModificationDate": 1718196484288,
+      "contentHash": "ad8e98dce3321d2cc518d48668cf4239",
+      "sourceName": "src/products/Loans/LoanBase/libraries/LoanTimelockLogic.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../interfaces/ITimelock.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanTimelockLogic"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/ILoanState.sol": {
+      "lastModificationDate": 1718196476944,
+      "contentHash": "a7aec8bdada7ec5f9d45039f2e930a4f",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/ILoanState.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ILoanState"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/libraries/LoanTypes.sol": {
+      "lastModificationDate": 1718196470047,
+      "contentHash": "f795377fa022ca5afb6d9ed5527e75a9",
+      "sourceName": "src/products/Loans/LoanBase/libraries/LoanTypes.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanTypes"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/libraries/LoanErrors.sol": {
+      "lastModificationDate": 1718196466663,
+      "contentHash": "dad2475aecc53219b5af5a46cd50109b",
+      "sourceName": "src/products/Loans/LoanBase/libraries/LoanErrors.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./LoanTypes.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanErrors"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/libraries/LoanValidation.sol": {
+      "lastModificationDate": 1718196486590,
+      "contentHash": "766751a716c3c1a83811a5918e8f1f47",
+      "sourceName": "src/products/Loans/LoanBase/libraries/LoanValidation.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanValidation"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/modules/LoanGovernance.sol": {
+      "lastModificationDate": 1718196484404,
+      "contentHash": "6f1834f5650226d6ae94fd60a1963362",
+      "sourceName": "src/products/Loans/LoanBase/modules/LoanGovernance.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/non-standard-repayment/INonStandardRepaymentModule.sol",
+        "./../libraries/LoanTypes.sol",
+        "./../libraries/LoanErrors.sol",
+        "./../interfaces/ILoanGovernance.sol",
+        "./../libraries/LoanLogic.sol",
+        "./LoanState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanGovernance"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/ILoanGovernance.sol": {
+      "lastModificationDate": 1718196479154,
+      "contentHash": "46447017dd5baa8cf440a11047d64f14",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/ILoanGovernance.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/fees/IFeesController.sol",
+        "../../../../common/non-standard-repayment/INonStandardRepaymentModule.sol",
+        "../../../../interfaces/ITimelock.sol",
+        "../libraries/LoanTimelockLogic.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ILoanGovernance"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/libraries/LoanLogic.sol": {
+      "lastModificationDate": 1718196490981,
+      "contentHash": "6b8a8b3654131f06a77c9bba02ff4944",
+      "sourceName": "src/products/Loans/LoanBase/libraries/LoanLogic.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../libraries/FixedPointMathLib.sol",
+        "./LoanErrors.sol",
+        "./LoanTypes.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanLogic"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/modules/LoanLender.sol": {
+      "lastModificationDate": 1718196496713,
+      "contentHash": "0e30a3108ce2dc46834e9c318bb993c7",
+      "sourceName": "src/products/Loans/LoanBase/modules/LoanLender.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/solmate/src/tokens/ERC721.sol",
+        "../../../../libraries/FixedPointMathLib.sol",
+        "./../libraries/LoanTypes.sol",
+        "./../libraries/LoanLogic.sol",
+        "../interfaces/ILoanLender.sol",
+        "./LoanState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanLender"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/ILoanLender.sol": {
+      "lastModificationDate": 1718196477932,
+      "contentHash": "301d696f2e08286cbfc7b66f46057136",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/ILoanLender.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ILoanLender"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/modules/LoanBorrower.sol": {
+      "lastModificationDate": 1718196493575,
+      "contentHash": "8ac701f953032ed3d8309511dfcf7072",
+      "sourceName": "src/products/Loans/LoanBase/modules/LoanBorrower.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../libraries/TimeValue.sol",
+        "../../../../libraries/FixedPointMathLib.sol",
+        "./../libraries/LoanTypes.sol",
+        "./../libraries/LoanLogic.sol",
+        "../interfaces/ILoanBorrower.sol",
+        "./LoanState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanBorrower"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/libraries/TimeValue.sol": {
+      "lastModificationDate": 1718196472445,
+      "contentHash": "749ed2176ed467bc2739dfb21c0a2bac",
+      "sourceName": "src/libraries/TimeValue.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./FixedPointMathLib.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "TimeValue"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/ILoanBorrower.sol": {
+      "lastModificationDate": 1718196469465,
+      "contentHash": "582223aa6f65df4fc73ade0669c2792f",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/ILoanBorrower.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ILoanBorrower"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/BulletLoan/Bullet.sol": {
+      "lastModificationDate": 1718196488167,
+      "contentHash": "485cad19753698651a6d6adff9d4445b",
+      "sourceName": "src/products/Loans/BulletLoan/Bullet.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../libraries/TimeValue.sol",
+        "../LoanBase/LoanBase.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "Bullet"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/LoanBase.sol": {
+      "lastModificationDate": 1718196489583,
+      "contentHash": "62c0163c4e464655c08c0ebe87bc4be0",
+      "sourceName": "src/products/Loans/LoanBase/LoanBase.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../interfaces/IPool.sol",
+        "./interfaces/ILoan.sol",
+        "./modules/LoanGovernance.sol",
+        "./modules/LoanLender.sol",
+        "./modules/LoanBorrower.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanBase"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/ILoan.sol": {
+      "lastModificationDate": 1718196465921,
+      "contentHash": "3cca13089b06c2d418ac76c0f80a5180",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/ILoan.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/rewards/PositionStatus.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ILoan"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/PositionStatus.sol": {
+      "lastModificationDate": 1718196466693,
+      "contentHash": "21d3b9fd89898f07a718a381e82f5bff",
+      "sourceName": "src/common/rewards/PositionStatus.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": []
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/BulletLoan/factory/BulletDeployer.sol": {
+      "lastModificationDate": 1718196482772,
+      "contentHash": "483293b0dcf2e737ab2b1c8472e559f0",
+      "sourceName": "src/products/Loans/BulletLoan/factory/BulletDeployer.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/custodian/PoolCustodian.sol",
+        "../Bullet.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "BulletDeployer"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/BulletLoan/factory/BulletFactory.sol": {
+      "lastModificationDate": 1718196468249,
+      "contentHash": "b0d321f974abad8b6f2b132df5b1e46b",
+      "sourceName": "src/products/Loans/BulletLoan/factory/BulletFactory.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/custodian/PoolCustodian.sol",
+        "../../../../common/fees/PoolTokenFeesController.sol",
+        "../../LoanBase/LoanFactoryBase.sol",
+        "./BulletDeployer.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "BulletFactory"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/LoanFactoryBase.sol": {
+      "lastModificationDate": 1718196487148,
+      "contentHash": "825f89fdd35e25fa87f7020e7393edaf",
+      "sourceName": "src/products/Loans/LoanBase/LoanFactoryBase.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../common/custodian/PoolCustodian.sol",
+        "../../../common/fees/PoolTokenFeesController.sol",
+        "../../../common/roles-manager/StandardRolesManager.sol",
+        "../../../interfaces/IProductFactory.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanFactoryBase"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol": {
+      "lastModificationDate": 1687163077579,
+      "contentHash": "4f4d4d7580eb523cda6913985baf1529",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IERC721.sol",
+        "./IERC721Receiver.sol",
+        "./extensions/IERC721Metadata.sol",
+        "../../utils/Address.sol",
+        "../../utils/Context.sol",
+        "../../utils/Strings.sol",
+        "../../utils/introspection/ERC165.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "ERC721"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC721/IERC721Receiver.sol": {
+      "lastModificationDate": 1687163077579,
+      "contentHash": "c22d4395e33763de693fd440c6fd10e1",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC721/IERC721Receiver.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC721Receiver"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/token/ERC721/extensions/IERC721Metadata.sol": {
+      "lastModificationDate": 1687163077580,
+      "contentHash": "efbc0d15b80a74e34dbe8da0f3e879bb",
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC721/extensions/IERC721Metadata.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../IERC721.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC721Metadata"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/RewardsModule.sol": {
+      "lastModificationDate": 1718196484288,
+      "contentHash": "e5540c655ac15b40afb13fec79df4ae6",
+      "sourceName": "src/common/rewards/modules/RewardsModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../roles-manager/Managed.sol",
+        "../RewardsManager.sol",
+        "./interfaces/IRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RewardsModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/RewardsManager.sol": {
+      "lastModificationDate": 1718196491990,
+      "contentHash": "370787ba3650038c094953cda84f1551",
+      "sourceName": "src/common/rewards/RewardsManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol",
+        "../../interfaces/IPool.sol",
+        "../roles-manager/Managed.sol",
+        "./IRewardsManager.sol",
+        "./modules/interfaces/IContinuousRewardsModule.sol",
+        "./modules/interfaces/ITermRewardsModule.sol",
+        "./modules/interfaces/IRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RewardsManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/IRewardsModule.sol": {
+      "lastModificationDate": 1718196472316,
+      "contentHash": "d92e0b79faa9871749cb733ee20e9e26",
+      "sourceName": "src/common/rewards/modules/interfaces/IRewardsModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRewardsModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/IRewardsManager.sol": {
+      "lastModificationDate": 1718196470356,
+      "contentHash": "afec60375e34ca4e6a33dc5b3f629b60",
+      "sourceName": "src/common/rewards/IRewardsManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol",
+        "./PositionStatus.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRewardsManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/ITermRewardsModule.sol": {
+      "lastModificationDate": 1718196468491,
+      "contentHash": "d4acd49f3a93b4bd82d6057e8acdafdd",
+      "sourceName": "src/common/rewards/modules/interfaces/ITermRewardsModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ITermRewardsModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/IContinuousRewardsModule.sol": {
+      "lastModificationDate": 1718196475403,
+      "contentHash": "38d2bbfc5a5f286ac5981eaa8a5d2b9d",
+      "sourceName": "src/common/rewards/modules/interfaces/IContinuousRewardsModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IContinuousRewardsModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/TermERC20Rewards.sol": {
+      "lastModificationDate": 1718196496102,
+      "contentHash": "5928d996d1aa7158da9e1835292c3eb0",
+      "sourceName": "src/common/rewards/modules/TermERC20Rewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "../../../libraries/FixedPointMathLib.sol",
+        "./interfaces/ITermERC20Rewards.sol",
+        "../RewardsManager.sol",
+        "./RewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "TermERC20Rewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/ITermERC20Rewards.sol": {
+      "lastModificationDate": 1718196467884,
+      "contentHash": "aadf17290d756b09908e6fd3a5009a79",
+      "sourceName": "src/common/rewards/modules/interfaces/ITermERC20Rewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./ITermRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ITermERC20Rewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/InstallmentLoan/factory/InstallmentLoanFactory.sol": {
+      "lastModificationDate": 1718196469810,
+      "contentHash": "05e1818231631902c072f2ce55af59b4",
+      "sourceName": "src/products/Loans/InstallmentLoan/factory/InstallmentLoanFactory.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/custodian/PoolCustodian.sol",
+        "../../../../common/fees/PoolTokenFeesController.sol",
+        "../../LoanBase/LoanFactoryBase.sol",
+        "./InstallmentLoanDeployer.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "InstallmentLoanFactory"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/InstallmentLoan/factory/InstallmentLoanDeployer.sol": {
+      "lastModificationDate": 1718196479154,
+      "contentHash": "80ca1a2bfee2df567490ba3a9272e688",
+      "sourceName": "src/products/Loans/InstallmentLoan/factory/InstallmentLoanDeployer.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/custodian/PoolCustodian.sol",
+        "./../InstallmentLoan.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "InstallmentLoanDeployer"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/InstallmentLoan/InstallmentLoan.sol": {
+      "lastModificationDate": 1718196490927,
+      "contentHash": "d1f57af0c3c99471dcc8c0168ff79211",
+      "sourceName": "src/products/Loans/InstallmentLoan/InstallmentLoan.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../LoanBase/interfaces/IPayableLoan.sol",
+        "../LoanBase/LoanBase.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "InstallmentLoan"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/IPayableLoan.sol": {
+      "lastModificationDate": 1718196475010,
+      "contentHash": "75734c52c1677ed66a7fb95ae3c46d9e",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/IPayableLoan.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IPayableLoan"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/interfaces/IRCLRewardsManager.sol": {
+      "lastModificationDate": 1718196468301,
+      "contentHash": "9b40695566989c4f5b0021db7bd704d2",
+      "sourceName": "src/products/RevolvingCreditLines/interfaces/IRCLRewardsManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../common/rewards/IRewardsManager.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRCLRewardsManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/RevolvingCreditLines/RCLRewardsManager.sol": {
+      "lastModificationDate": 1718196488160,
+      "contentHash": "af42d5a2a4827baeca7fcc9ffa76965d",
+      "sourceName": "src/products/RevolvingCreditLines/RCLRewardsManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../common/rewards/RewardsManager.sol",
+        "./interfaces/IRCLRewardsManager.sol",
+        "./RevolvingCreditLine.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RCLRewardsManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/LoanRewardsManager.sol": {
+      "lastModificationDate": 1718196488166,
+      "contentHash": "5ef5a7541222abb429132316d0a7a168",
+      "sourceName": "src/products/Loans/LoanBase/LoanRewardsManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../common/rewards/RewardsManager.sol",
+        "./interfaces/ILoanRewardsManager.sol",
+        "./interfaces/ILoan.sol",
+        "./interfaces/ILoanState.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "LoanRewardsManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/LoanBase/interfaces/ILoanRewardsManager.sol": {
+      "lastModificationDate": 1718196469740,
+      "contentHash": "97527c3359a8f1f5ab8d347784a6637c",
+      "sourceName": "src/products/Loans/LoanBase/interfaces/ILoanRewardsManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/rewards/IRewardsManager.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ILoanRewardsManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/ICustodianRewards.sol": {
+      "lastModificationDate": 1718196465805,
+      "contentHash": "7fb72f61fa491ca2da14326368012fa9",
+      "sourceName": "src/common/rewards/modules/interfaces/ICustodianRewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IContinuousRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ICustodianRewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/CustodianRewards.sol": {
+      "lastModificationDate": 1718196488966,
+      "contentHash": "965c574276b11e1c1737fb1a998c7169",
+      "sourceName": "src/common/rewards/modules/CustodianRewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../libraries/FixedPointMathLib.sol",
+        "../../custodian/IPoolCustodian.sol",
+        "./interfaces/ICustodianRewards.sol",
+        "./RewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "CustodianRewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/IRateWeightedTermERC20Rewards.sol": {
+      "lastModificationDate": 1718196471982,
+      "contentHash": "bbd7f460d4b4c2c67d1a6100da8c8aee",
+      "sourceName": "src/common/rewards/modules/interfaces/IRateWeightedTermERC20Rewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./ITermERC20Rewards.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IRateWeightedTermERC20Rewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/RateWeightedTermERC20Rewards.sol": {
+      "lastModificationDate": 1718196484406,
+      "contentHash": "74b899895beeca98c0145f6c37591bf4",
+      "sourceName": "src/common/rewards/modules/RateWeightedTermERC20Rewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./TermERC20Rewards.sol",
+        "./interfaces/IRateWeightedTermERC20Rewards.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "RateWeightedTermERC20Rewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/interfaces/IContinuousERC20Rewards.sol": {
+      "lastModificationDate": 1718196467525,
+      "contentHash": "d1de43c523da8b5be1a2db24cdecd0af",
+      "sourceName": "src/common/rewards/modules/interfaces/IContinuousERC20Rewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IContinuousRewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IContinuousERC20Rewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/rewards/modules/ContinuousERC20Rewards.sol": {
+      "lastModificationDate": 1718196492912,
+      "contentHash": "dd59ef781ce214d3643b843fe8e05e50",
+      "sourceName": "src/common/rewards/modules/ContinuousERC20Rewards.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "./interfaces/IContinuousERC20Rewards.sol",
+        "../../../libraries/FixedPointMathLib.sol",
+        "./RewardsModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ContinuousERC20Rewards"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/non-standard-repayment/BaseNonStandardRepaymentModule.sol": {
+      "lastModificationDate": 1718196484414,
+      "contentHash": "9d0153d06a5bfdd958c4cd11639ff1f0",
+      "sourceName": "src/common/non-standard-repayment/BaseNonStandardRepaymentModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol",
+        "../../interfaces/IPool.sol",
+        "../../libraries/FixedPointMathLib.sol",
+        "../custodian/IPoolCustodian.sol",
+        "../roles-manager/Managed.sol",
+        "./INonStandardRepaymentModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "BaseNonStandardRepaymentModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/non-standard-repayment/ManagedNonStandardRepaymentModule.sol": {
+      "lastModificationDate": 1718196484395,
+      "contentHash": "cf9c655eb42255763f9ba905e9e7eff4",
+      "sourceName": "src/common/non-standard-repayment/ManagedNonStandardRepaymentModule.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+        "../../libraries/FixedPointMathLib.sol",
+        "../roles-manager/interfaces/IRolesManager.sol",
+        "./BaseNonStandardRepaymentModule.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "ManagedNonStandardRepaymentModule"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol": {
+      "lastModificationDate": 1687163077584,
+      "contentHash": "8206339fb35134e364332d17ea7b5d60",
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "MerkleProof"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/CouponBulletLoan/factory/CouponBulletFactory.sol": {
+      "lastModificationDate": 1718196466983,
+      "contentHash": "550370323ccf6ff4c29ed801b3f4fa7e",
+      "sourceName": "src/products/Loans/CouponBulletLoan/factory/CouponBulletFactory.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../../../../common/custodian/PoolCustodian.sol",
+        "../../../../common/fees/PoolTokenFeesController.sol",
+        "../../LoanBase/LoanFactoryBase.sol",
+        "./CouponBulletDeployer.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "CouponBulletFactory"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/CouponBulletLoan/factory/CouponBulletDeployer.sol": {
+      "lastModificationDate": 1718196482785,
+      "contentHash": "bbc8613061219c188137f02ca1a3157d",
+      "sourceName": "src/products/Loans/CouponBulletLoan/factory/CouponBulletDeployer.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../CouponBullet.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "CouponBulletDeployer"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/products/Loans/CouponBulletLoan/CouponBullet.sol": {
+      "lastModificationDate": 1718196481441,
+      "contentHash": "942599ec95e3fb05710f3f46bbbd2fa4",
+      "sourceName": "src/products/Loans/CouponBulletLoan/CouponBullet.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "../LoanBase/interfaces/IPayableLoan.sol",
+        "../LoanBase/LoanBase.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "CouponBullet"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/common/custodian/adapters/NeutralAdapter.sol": {
+      "lastModificationDate": 1718196473332,
+      "contentHash": "22240821464e36181940e7662f98c449",
+      "sourceName": "src/common/custodian/adapters/NeutralAdapter.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol",
+        "./IAdapter.sol",
+        "../CustodianStorage.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "NeutralAdapter"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/periphery/migration/V1Migration.sol": {
+      "lastModificationDate": 1718196484581,
+      "contentHash": "fce90401b709c37521a0bb0b940abad4",
+      "sourceName": "src/periphery/migration/V1Migration.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "./interfaces/IMigration.sol",
+        "./interfaces/IPositionManager.sol",
+        "../../products/RevolvingCreditLines/interfaces/IRevolvingCreditLine.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "V1Migration"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/periphery/migration/interfaces/IMigration.sol": {
+      "lastModificationDate": 1718196472169,
+      "contentHash": "3af3bb99866e9867c5cb3bb2d6ed232e",
+      "sourceName": "src/periphery/migration/interfaces/IMigration.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "IMigration"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/periphery/migration/interfaces/IPositionManager.sol": {
+      "lastModificationDate": 1718194575370,
+      "contentHash": "97617371a0064a0ee3be1cdcb26399b1",
+      "sourceName": "src/periphery/migration/interfaces/IPositionManager.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "./IPoolsController.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IPositionManager"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/periphery/migration/interfaces/IPoolsController.sol": {
+      "lastModificationDate": 1709722523901,
+      "contentHash": "00bdbbef3552772abcefdf10c728fc29",
+      "sourceName": "src/periphery/migration/interfaces/IPoolsController.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IPoolsController"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/periphery/migration/V2Migration.sol": {
+      "lastModificationDate": 1718196484408,
+      "contentHash": "2cbc8b273e077b018aef27724a6f5a8e",
+      "sourceName": "src/periphery/migration/V2Migration.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "./interfaces/IMigration.sol",
+        "../../products/RevolvingCreditLines/RevolvingCreditLine.sol"
+      ],
+      "versionPragmas": [
+        "0.8.25"
+      ],
+      "artifacts": [
+        "V2Migration"
+      ]
+    },
+    "/Users/steco/Desktop/Atlendis/priv-contracts-v2/src/mocks/Token.sol": {
+      "lastModificationDate": 1709722523895,
+      "contentHash": "3e3f94e2d3fa9be4f97729bb0c6ba1b3",
+      "sourceName": "src/mocks/Token.sol",
+      "solcConfig": {
+        "version": "0.8.25",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "london",
+          "viaIR": true,
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata",
+                "devdoc",
+                "userdoc",
+                "storageLayout",
+                "evm.gasEstimates",
+                "devdoc",
+                "userdoc"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          },
+          "metadata": {
+            "useLiteralContent": true
+          },
+          "libraries": {
+            "": {
+              "__CACHE_BREAKER__": "0x000000008f5bf6125b026ab8973805365c790d29"
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Token"
+      ]
+    }
+  }
+}

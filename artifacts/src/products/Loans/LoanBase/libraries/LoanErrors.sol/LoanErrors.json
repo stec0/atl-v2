@@ -1,0 +1,181 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "LoanErrors",
+  "sourceName": "src/products/Loans/LoanBase/libraries/LoanErrors.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "LOAN_ALLOWED_ONLY_BOOK_BUILDING_PHASE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_BOOK_BUILDING_TIME_NOT_OVER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_BORROW_AMOUNT_OUT_OF_RANGE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_BORROW_AMOUNT_TOO_HIGH",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_DEPOSIT_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_EARLY_PARTIAL_REPAY_NOT_ALLOWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_INSTALLMENTS_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_INVALID_FEES_CONTROLLER_MANAGED_POOL",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_INVALID_PHASE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_INVALID_RATE_SPACING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_MATURITY_REACHED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_MGMT_ONLY_OWNER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_NOT_ENOUGH_FUNDS_AVAILABLE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_NO_CANCELLATION_FEE_TO_WITHDRAW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_NO_FINAL_PAYMENT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_NO_LIQUIDITY",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_NO_PAYMENTS_DUE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ONLY_BORROWER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ONLY_FINAL_PAYMENT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ONLY_GOVERNANCE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ONLY_LENDER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ONLY_OPERATOR",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ORIGINATION_PERIOD_STILL_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_ORIGINATION_PHASE_EXPIRED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_OUT_OF_BOUND_MAX_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_OUT_OF_BOUND_MIN_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_POSITIONS_NOT_EXIST",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_REMAINING_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_REPAY_TOO_EARLY",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_TIMELOCK",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_WITHDRAWAL_NOT_AVAILABLE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_WITHDRAW_AMOUNT_TOO_LARGE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_WITHDRAW_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LOAN_WRONG_INPUT",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea264697066735822122028de084eee3e35089328f78823fb5bf2c603722e4a036127eddd9990a74d4ca264736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea264697066735822122028de084eee3e35089328f78823fb5bf2c603722e4a036127eddd9990a74d4ca264736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

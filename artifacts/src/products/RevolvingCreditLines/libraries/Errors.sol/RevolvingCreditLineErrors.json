@@ -1,0 +1,201 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "RevolvingCreditLineErrors",
+  "sourceName": "src/products/RevolvingCreditLines/libraries/Errors.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "RCL_AMOUNT_EXCEEDS_MAX",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_AMOUNT_TOO_HIGH",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_BORROW_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_CANNOT_EXIT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_DEPOSIT_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_DETACH_NOT_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_EXIT_NOT_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_FORCE_WITHDRAW_ONLY_GOVERNANCE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_HAS_OPTED_OUT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_INVALID_FEES_CONTROLLER_MANAGED_POOL",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_INVALID_PHASE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_INVALID_RATE_SPACING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_LATE_ROLLOVER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_LOAN_IN_ROLLOVER_PERIOD",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_LOAN_RUNNING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_MATURITY_PASSED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_NO_LIQUIDITY",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_NO_LOAN_RUNNING",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_BORROWER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_LENDER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_OPERATOR",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_OWNER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ONLY_REPAYER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_OPT_OUT_NOT_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_OUT_OF_BOUND_MAX_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_OUT_OF_BOUND_MIN_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_FULLY_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_NOT_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_POSITION_NOT_FULLY_BORROWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_RECONFIGURE_LOAN_NOT_OVER",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_RECONFIGURE_SAME_RATE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_REMAINING_AMOUNT_TOO_LOW",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_REPAY_TOO_EARLY",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_ROLLOVER_NOT_ACTIVE",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_TIMELOCK",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RCL_WRONG_INPUT",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea26469706673582212205305e5a0ebaf3b218302c4eb693521c7c38da45fe2df768db72f8a362664008264736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea26469706673582212205305e5a0ebaf3b218302c4eb693521c7c38da45fe2df768db72f8a362664008264736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

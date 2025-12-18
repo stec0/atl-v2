@@ -1,0 +1,98 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "LoanFactoryBase",
+  "sourceName": "src/products/Loans/LoanBase/LoanFactoryBase.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "INVALID_PRODUCT_PARAMS",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PAYMENT_PERIOD",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "REPAYMENT_PERIOD_TOO_HIGH",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "UNAUTHORIZED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ZERO_ADDRESS_NOT_ALLOWED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "FACTORY_REGISTRY",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "governance",
+          "type": "address"
+        },
+        {
+          "internalType": "bytes",
+          "name": "custodianConfig",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes",
+          "name": "feesControllerConfig",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes",
+          "name": "ratesAmountsConfig",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes",
+          "name": "durationsConfig",
+          "type": "bytes"
+        },
+        {
+          "internalType": "string",
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "symbol",
+          "type": "string"
+        }
+      ],
+      "name": "deploy",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "instance",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

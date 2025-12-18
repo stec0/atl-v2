@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "LoanTimelockLogic",
+  "sourceName": "src/products/Loans/LoanBase/libraries/LoanTimelockLogic.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220655870b8b2287ce23895db7e5426f51062cfcc781fc3929c9ae75a6273c291cc64736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220655870b8b2287ce23895db7e5426f51062cfcc781fc3929c9ae75a6273c291cc64736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

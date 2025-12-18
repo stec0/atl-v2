@@ -1,0 +1,8 @@
+{
+  "compile_force_framework": "foundry",
+  "filter_paths": "(mocks/|mock-brownie/|test/|openzeppelin-contracts/|openzeppelin-contracts-upgradeable/|solmate/|forge-std/)",
+  "exclude_informational": false,
+  "exclude_low": false,
+  "exclude_medium": false,
+  "exclude_high": false
+}

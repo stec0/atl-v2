@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "SafeERC20",
+  "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220c8f08b8ef4a5daff4c5d6c87ec2b38ed3865c86a517c000b963bae9353cd2b3f64736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220c8f08b8ef4a5daff4c5d6c87ec2b38ed3865c86a517c000b963bae9353cd2b3f64736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

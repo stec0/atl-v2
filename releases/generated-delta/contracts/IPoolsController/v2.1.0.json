@@ -1,0 +1,80 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "IPoolsController",
+  "sourceName": "src/periphery/migration/interfaces/IPoolsController.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "poolHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "getPoolParameters",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "underlyingToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint128",
+          "name": "minRate",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "maxRate",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "rateSpacing",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "maxBorrowableAmount",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "loanDuration",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "liquidityRewardsDistributionRate",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "cooldownPeriod",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "repaymentPeriod",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "lateRepayFeePerBondRate",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "liquidityRewardsActivationThreshold",
+          "type": "uint128"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

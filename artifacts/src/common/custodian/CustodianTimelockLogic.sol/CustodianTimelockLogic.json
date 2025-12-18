@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "CustodianTimelockLogic",
+  "sourceName": "src/common/custodian/CustodianTimelockLogic.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea26469706673582212204028352f5a56f6a531104d844a6e0a42c9b41a6078a49a5607620ca1a5eaab7764736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea26469706673582212204028352f5a56f6a531104d844a6e0a42c9b41a6078a49a5607620ca1a5eaab7764736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

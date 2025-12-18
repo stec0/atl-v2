@@ -1,0 +1,69 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "ITimelock",
+  "sourceName": "src/interfaces/ITimelock.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "TIMELOCK_ALREADY_EXECUTED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TIMELOCK_ALREADY_INITIATED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TIMELOCK_DELAY_TOO_SMALL",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TIMELOCK_INEXISTANT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TIMELOCK_NOT_READY",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [],
+      "name": "TimelockCancelled",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "transferredAmount",
+          "type": "uint256"
+        }
+      ],
+      "name": "TimelockExecuted",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "cancelTimelock",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "executeTimelock",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

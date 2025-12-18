@@ -1,0 +1,135 @@
+{
+  "address": "0x45e405A4a12A38ba51B5168c7B91D02f66e93087",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "INVALID_PRODUCT_PARAMS",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "INVALID_RATE_BOUNDARIES",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "INVALID_RATE_PARAMETERS",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "INVALID_ZERO_MIN_DEPOSIT_AMOUNT",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "INVALID_ZERO_RATE_SPACING",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes",
+          "name": "parametersConfig",
+          "type": "bytes"
+        }
+      ],
+      "name": "validateDeployment",
+      "outputs": [],
+      "stateMutability": "pure",
+      "type": "function"
+    }
+  ],
+  "transactionHash": "0x1678cdd2e6018ec17f71de9bc7e33294e74a083b2e15d354bb5a3c91faa0d6b1",
+  "receipt": {
+    "to": null,
+    "from": "0x25371B936fD45e67F00dfEa1cd6A3e77105DD0FA",
+    "contractAddress": "0x45e405A4a12A38ba51B5168c7B91D02f66e93087",
+    "transactionIndex": 29,
+    "gasUsed": "207779",
+    "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000008000000000000002000000000000000000000000000000000000000000800000000000000000000100000000000000000000000000000000000000000000000000000000000080000000000000000040000000040000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000004000000000000000000001000000000000000000000000000000120000000000000000000000000000000000000000000000000000000000000000020000100000",
+    "blockHash": "0x2510eddad755fb7fcca6755dbccbc5554afd169a5059085f60c4e65c4ad01954",
+    "transactionHash": "0x1678cdd2e6018ec17f71de9bc7e33294e74a083b2e15d354bb5a3c91faa0d6b1",
+    "logs": [
+      {
+        "transactionIndex": 29,
+        "blockNumber": 42269527,
+        "transactionHash": "0x1678cdd2e6018ec17f71de9bc7e33294e74a083b2e15d354bb5a3c91faa0d6b1",
+        "address": "0x0000000000000000000000000000000000001010",
+        "topics": [
+          "0x4dfe1bbbcf077ddc3e01291eea2d5c70c2b422b415d95645b9adcfd678cb1d63",
+          "0x0000000000000000000000000000000000000000000000000000000000001010",
+          "0x00000000000000000000000025371b936fd45e67f00dfea1cd6a3e77105dd0fa",
+          "0x0000000000000000000000009ead03f7136fc6b4bdb0780b00a1c14ae5a8b6d0"
+        ],
+        "data": "0x000000000000000000000000000000000000000000000000001da72915caf5a900000000000000000000000000000000000000000000000010752fd865b38c51000000000000000000000000000000000000000000000afe3c599203c0fdb061000000000000000000000000000000000000000000000000105788af4fe896a8000000000000000000000000000000000000000000000afe3c77392cd6c8a60a",
+        "logIndex": 102,
+        "blockHash": "0x2510eddad755fb7fcca6755dbccbc5554afd169a5059085f60c4e65c4ad01954"
+      }
+    ],
+    "blockNumber": 42269527,
+    "cumulativeGasUsed": "4830815",
+    "status": 1,
+    "byzantium": true
+  },
+  "args": [],
+  "numDeployments": 1,
+  "solcInputHash": "98b5a4ca60849fd649718634c2181adb",
+  "metadata": "{\"compiler\":{\"version\":\"0.8.13+commit.abaa5c0e\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"name\":\"INVALID_PRODUCT_PARAMS\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"INVALID_RATE_BOUNDARIES\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"INVALID_RATE_PARAMETERS\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"INVALID_ZERO_MIN_DEPOSIT_AMOUNT\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"INVALID_ZERO_RATE_SPACING\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"bytes\",\"name\":\"parametersConfig\",\"type\":\"bytes\"}],\"name\":\"validateDeployment\",\"outputs\":[],\"stateMutability\":\"pure\",\"type\":\"function\"}],\"devdoc\":{\"author\":\"Atlendis Labs\",\"kind\":\"dev\",\"methods\":{\"validateDeployment(bytes)\":{\"details\":\"Parameters are packed in bytes to improve readability and prevent stack too deep errors\",\"params\":{\"parametersConfig\":\"Parameters related to the pool configuration\"}}},\"title\":\"RCLValidation\",\"version\":1},\"userdoc\":{\"errors\":{\"INVALID_PRODUCT_PARAMS()\":[{\"notice\":\"Thrown when constructor data is invalid\"}],\"INVALID_RATE_BOUNDARIES()\":[{\"notice\":\"Thrown when invalid rate boundaries parameters are given\"}],\"INVALID_RATE_PARAMETERS()\":[{\"notice\":\"Thrown when invalid rate parameters are given\"}],\"INVALID_ZERO_MIN_DEPOSIT_AMOUNT()\":[{\"notice\":\"Thrown when min deposit amount is set as zero\"}],\"INVALID_ZERO_RATE_SPACING()\":[{\"notice\":\"Thrown when zero rate spacing input is given\"}]},\"kind\":\"user\",\"methods\":{\"validateDeployment(bytes)\":{\"notice\":\"Validation of the parameters used for the pool deployment\"}},\"version\":1}},\"settings\":{\"compilationTarget\":{\"src/products/RevolvingCreditLines/libraries/RCLValidation.sol\":\"RCLValidation\"},\"evmVersion\":\"london\",\"libraries\":{\":__CACHE_BREAKER__\":\"0x000000008f5bf6125b026ab8973805365c790d29\"},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"src/products/RevolvingCreditLines/libraries/RCLValidation.sol\":{\"content\":\"// SPDX-License-Identifier: AGPL-3.0\\npragma solidity 0.8.13;\\n\\n/**\\n * @title RCLValidation\\n * @author Atlendis Labs\\n */\\nlibrary RCLValidation {\\n    /*//////////////////////////////////////////////////////////////\\n                                ERRORS\\n    //////////////////////////////////////////////////////////////*/\\n\\n    /**\\n     * @notice Thrown when constructor data is invalid\\n     */\\n    error INVALID_PRODUCT_PARAMS();\\n\\n    /**\\n     * @notice Thrown when invalid rate boundaries parameters are given\\n     */\\n    error INVALID_RATE_BOUNDARIES();\\n\\n    /**\\n     * @notice Thrown when zero rate spacing input is given\\n     */\\n    error INVALID_ZERO_RATE_SPACING();\\n\\n    /**\\n     * @notice Thrown when invalid rate parameters are given\\n     */\\n    error INVALID_RATE_PARAMETERS();\\n\\n    /**\\n     * @notice Thrown when min deposit amount is set as zero\\n     */\\n    error INVALID_ZERO_MIN_DEPOSIT_AMOUNT();\\n\\n    /*//////////////////////////////////////////////////////////////\\n                                FUNCTIONS\\n    //////////////////////////////////////////////////////////////*/\\n\\n    /**\\n     * @notice Validation of the parameters used for the pool deployment\\n     * @dev Parameters are packed in bytes to improve readability and prevent stack too deep errors\\n     * @param parametersConfig Parameters related to the pool configuration\\n     */\\n    function validateDeployment(bytes memory parametersConfig) public pure {\\n        if (parametersConfig.length != 256) revert INVALID_PRODUCT_PARAMS();\\n\\n        (, uint256 minRate, uint256 maxRate, uint256 rateSpacing, , uint256 minDepositAmount, ) = abi.decode(\\n            parametersConfig,\\n            (uint256, uint256, uint256, uint256, uint256, uint256, uint256)\\n        );\\n\\n        if (minRate >= maxRate) revert INVALID_RATE_BOUNDARIES();\\n        if (rateSpacing == 0) revert INVALID_ZERO_RATE_SPACING();\\n        if ((maxRate - minRate) % rateSpacing != 0) revert INVALID_RATE_PARAMETERS();\\n        if (minDepositAmount == 0) revert INVALID_ZERO_MIN_DEPOSIT_AMOUNT();\\n    }\\n}\\n\",\"keccak256\":\"0xce7168d915f766c5afa81567e07d4c29a5aca5bf79bc98c88b30c45ac7a2239a\",\"license\":\"AGPL-3.0\"}},\"version\":1}",
+  "bytecode": "0x6102cb61003a600b82828239805160001a60731461002d57634e487b7160e01b600052600060045260246000fd5b30600052607381538281f3fe73000000000000000000000000000000000000000030146080604052600436106100355760003560e01c8063231fb9b51461003a575b600080fd5b61004d610048366004610149565b61004f565b005b8051610100146100725760405163441fa27160e01b815260040160405180910390fd5b6000806000808480602001905181019061008c91906101fa565b50955050945094509450508284106100b7576040516364ef823960e01b815260040160405180910390fd5b816000036100d85760405163ee70346d60e01b815260040160405180910390fd5b816100e3858561024e565b6100ed9190610273565b1561010b576040516335c58f4960e01b815260040160405180910390fd5b8060000361012c57604051631519434f60e11b815260040160405180910390fd5b5050505050565b634e487b7160e01b600052604160045260246000fd5b60006020828403121561015b57600080fd5b813567ffffffffffffffff8082111561017357600080fd5b818401915084601f83011261018757600080fd5b81358181111561019957610199610133565b604051601f8201601f19908116603f011681019083821181831017156101c1576101c1610133565b816040528281528760208487010111156101da57600080fd5b826020860160208301376000928101602001929092525095945050505050565b600080600080600080600060e0888a03121561021557600080fd5b5050855160208701516040880151606089015160808a015160a08b015160c0909b0151949c939b50919990985090965094509092509050565b60008282101561026e57634e487b7160e01b600052601160045260246000fd5b500390565b60008261029057634e487b7160e01b600052601260045260246000fd5b50069056fea264697066735822122046e2f38245803774edb7998e0e2a699f2ad223ca0eeb2f75b61fa6804f54fa1264736f6c634300080d0033",
+  "deployedBytecode": "0x73000000000000000000000000000000000000000030146080604052600436106100355760003560e01c8063231fb9b51461003a575b600080fd5b61004d610048366004610149565b61004f565b005b8051610100146100725760405163441fa27160e01b815260040160405180910390fd5b6000806000808480602001905181019061008c91906101fa565b50955050945094509450508284106100b7576040516364ef823960e01b815260040160405180910390fd5b816000036100d85760405163ee70346d60e01b815260040160405180910390fd5b816100e3858561024e565b6100ed9190610273565b1561010b576040516335c58f4960e01b815260040160405180910390fd5b8060000361012c57604051631519434f60e11b815260040160405180910390fd5b5050505050565b634e487b7160e01b600052604160045260246000fd5b60006020828403121561015b57600080fd5b813567ffffffffffffffff8082111561017357600080fd5b818401915084601f83011261018757600080fd5b81358181111561019957610199610133565b604051601f8201601f19908116603f011681019083821181831017156101c1576101c1610133565b816040528281528760208487010111156101da57600080fd5b826020860160208301376000928101602001929092525095945050505050565b600080600080600080600060e0888a03121561021557600080fd5b5050855160208701516040880151606089015160808a015160a08b015160c0909b0151949c939b50919990985090965094509092509050565b60008282101561026e57634e487b7160e01b600052601160045260246000fd5b500390565b60008261029057634e487b7160e01b600052601260045260246000fd5b50069056fea264697066735822122046e2f38245803774edb7998e0e2a699f2ad223ca0eeb2f75b61fa6804f54fa1264736f6c634300080d0033",
+  "devdoc": {
+    "author": "Atlendis Labs",
+    "kind": "dev",
+    "methods": {
+      "validateDeployment(bytes)": {
+        "details": "Parameters are packed in bytes to improve readability and prevent stack too deep errors",
+        "params": {
+          "parametersConfig": "Parameters related to the pool configuration"
+        }
+      }
+    },
+    "title": "RCLValidation",
+    "version": 1
+  },
+  "userdoc": {
+    "errors": {
+      "INVALID_PRODUCT_PARAMS()": [
+        {
+          "notice": "Thrown when constructor data is invalid"
+        }
+      ],
+      "INVALID_RATE_BOUNDARIES()": [
+        {
+          "notice": "Thrown when invalid rate boundaries parameters are given"
+        }
+      ],
+      "INVALID_RATE_PARAMETERS()": [
+        {
+          "notice": "Thrown when invalid rate parameters are given"
+        }
+      ],
+      "INVALID_ZERO_MIN_DEPOSIT_AMOUNT()": [
+        {
+          "notice": "Thrown when min deposit amount is set as zero"
+        }
+      ],
+      "INVALID_ZERO_RATE_SPACING()": [
+        {
+          "notice": "Thrown when zero rate spacing input is given"
+        }
+      ]
+    },
+    "kind": "user",
+    "methods": {
+      "validateDeployment(bytes)": {
+        "notice": "Validation of the parameters used for the pool deployment"
+      }
+    },
+    "version": 1
+  },
+  "storageLayout": {
+    "storage": [],
+    "types": null
+  }
+}

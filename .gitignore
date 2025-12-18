@@ -1,0 +1,29 @@
+out/
+node_modules
+.env
+broadcast
+.openzeppelin/unknown-*.json
+.openzeppelin/factory-registry-unknown-*.json
+yarn-error.log
+target
+script/inputs/*.json
+!script/inputs/*example*
+typechain/
+lcov.info
+deployments/localhost
+
+
+# Hardhat files
+cache
+artifacts
+releases/tmp
+!releases/**/artifacts
+cache_hardhat
+
+# Build
+releases/generated-delta
+dist
+dist-old
+dist-tmp
+abis
+releases-typechain

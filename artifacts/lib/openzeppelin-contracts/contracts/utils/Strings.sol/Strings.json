@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "Strings",
+  "sourceName": "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220e73fe0e42a20b4e24f1f979125196598216cc4da964f87d45e9fa44b7334362a64736f6c63430008190033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220e73fe0e42a20b4e24f1f979125196598216cc4da964f87d45e9fa44b7334362a64736f6c63430008190033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
